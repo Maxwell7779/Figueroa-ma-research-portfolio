@@ -7,7 +7,7 @@ Independent M&A and SME research from public PSE Edge / SEC filings, built for s
 
 **DoubleDragon / MerryMart One-Page Deal Brief (PDF)(01-deal-brief/Figueroa-DD-MerryMart-Deal-Brief-2026-12.pdf)**
 
-Related-party take-private at ₱0.48/share (inside FTI's ₱0.34–₱0.56 range). At 57.6x FY24 P/E vs ~8.5–9.7x for PH food retail, the gap comes mostly from the earnings drop—fair only if margins recover. EV ₱11.23B; 18.8x EV/EBITDA
+Related-party take-private at ₱0.48/share. At 57.6x FY24 P/E vs ~8.5–9.7x for PH food retail, the gap comes mostly from the earnings drop fair only if margins recover. EV ₱11.23B; 18.8x EV/EBITDA
 
 ## Other files
 
